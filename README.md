@@ -4,6 +4,7 @@ I build local-first tools in Python and TypeScript. When I use AI to organize do
 
 ## Selected projects
 
+- **[Recount Relay](https://github.com/Yurii201811/recount-relay)** compares inventory exports and spots changes that cancel across bins. A second person can count the flagged items offline without seeing the original quantities. [Download the single HTML file](https://github.com/Yurii201811/recount-relay/releases/latest/download/Recount-Relay.html).
 - **[TaskSignal](https://github.com/Yurii201811/tasksignal)** turns recurring problems in public discussions into software project briefs. You can trace each idea back to the posts that inspired it. [See the review queue](https://github.com/Yurii201811/tasksignal/blob/main/docs/images/dashboard-browser-verified.jpg).
 - **[MetroPulse Lakehouse](https://github.com/Yurii201811/metropulse-lakehouse)** processes simulated trips and payments with DuckDB and FastAPI. It catches duplicate payments before they inflate revenue reports. [See the dashboard](https://github.com/Yurii201811/metropulse-lakehouse/blob/main/docs/dashboard-observability-screenshot.png).
 - **[BalanceDocket](https://github.com/Yurii201811/closeproof)** helps accountants review month-end adjustments. You can inspect the source documents, check the calculation and record your decision. [Try the local demo](https://github.com/Yurii201811/closeproof#judge-quick-start).
