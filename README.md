@@ -1,19 +1,20 @@
 [![Yurii Bakurov — Full-stack engineering, systems and applied AI](assets/portfolio.png)](https://yurii201811.github.io/)
 
-I build software that helps people check their work, from a warehouse recount to a month-end adjustment. I also contribute to compilers, command-line tools and developer infrastructure.
+I build full-stack applications, data pipelines and local AI tools. I like problems where a small error can slip through an otherwise successful run, like a caption that changes a price or two stock counts that cancel each other out.
 
-**[Explore my portfolio](https://yurii201811.github.io/)** · [Try an inventory comparison](https://yurii201811.github.io/demos/recount-relay/) · [Browse merged contributions](https://yurii201811.github.io/open-source/)
+**[Explore my portfolio](https://yurii201811.github.io/)** · [Check captions](https://yurii201811.github.io/demos/cuedecimal/) · [Compare stock counts](https://yurii201811.github.io/demos/recount-relay/) · [Browse merged contributions](https://yurii201811.github.io/open-source/)
 
 ## Selected work
 
 | Project | What you can do |
 | --- | --- |
+| [CueDecimal](https://github.com/Yurii201811/cuedecimal) | Catch “50 pence” becoming “50 pounds” in captions with the same Rust engine on the command line and in WebAssembly. [Listen to both readings](https://yurii201811.github.io/#work) or [check the benchmark and its misses](https://yurii201811.github.io/projects/cuedecimal/#evaluation). |
 | [Recount Relay](https://github.com/Yurii201811/recount-relay) | Find stock changes that cancel across bins. Give a second person an [offline worksheet](https://github.com/Yurii201811/recount-relay/releases/latest/download/Recount-Relay.html) that hides the expected counts. |
 | [TaskSignal](https://github.com/Yurii201811/tasksignal) | [Trace a project idea](https://yurii201811.github.io/projects/tasksignal/#walkthrough) back to the original reports, then see how the next scan handles repeats. Built with Next.js, FastAPI and PostgreSQL. |
 | [MetroPulse](https://github.com/Yurii201811/metropulse-lakehouse) | Replay simulated transit and payment data in DuckDB. [Inspect the report](https://yurii201811.github.io/demos/metropulse/) and see which records were excluded. |
 | [BalanceDocket](https://github.com/Yurii201811/closeproof) | Check the dates and arithmetic behind a proposed adjustment. [See where the local model participates](https://yurii201811.github.io/projects/balancedocket/#evaluation) and what a person decides. |
-| [Paperless Review Companion](https://github.com/Yurii201811/paperless-review-companion) | Preview document tags from a local model and review exceptions before changing a Paperless-ngx archive. |
-| [TriageLens](https://github.com/Yurii201811/TriageLens) | Practice triaging sample issues, checking evidence and editing replies without posting to GitHub. |
+| [Paperless Review Companion](https://github.com/Yurii201811/paperless-review-companion) | Resume an interrupted batch and [compare two sets of document tags](https://yurii201811.github.io/projects/paperless/). See which decisions got worse, even when both scores match. |
+| [TriageLens](https://github.com/Yurii201811/TriageLens) | Review sample issues and edit replies without posting to GitHub. [Try a two-tab review](https://github.com/Yurii201811/TriageLens#try-a-two-tab-review) to see how it handles conflicting edits. |
 
 ## Open source
 
