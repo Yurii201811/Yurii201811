@@ -14,7 +14,7 @@ I build full-stack applications, data pipelines and local AI tools. I like probl
 | [MetroPulse](https://github.com/Yurii201811/metropulse-lakehouse) | Replay simulated transit and payment data in DuckDB. [Inspect the report](https://yurii201811.github.io/demos/metropulse/) and see which records were excluded. |
 | [BalanceDocket](https://github.com/Yurii201811/closeproof) | Check the dates and arithmetic behind a proposed adjustment. [See where the local model participates](https://yurii201811.github.io/projects/balancedocket/#evaluation) and what a person decides. |
 | [Paperless Review Companion](https://github.com/Yurii201811/paperless-review-companion) | Resume an interrupted batch and [compare two sets of document tags](https://yurii201811.github.io/projects/paperless/). See which decisions got worse, even when both scores match. |
-| [TriageLens](https://github.com/Yurii201811/TriageLens) | Review sample issues and edit replies without posting to GitHub. [Try a two-tab review](https://github.com/Yurii201811/TriageLens#try-a-two-tab-review) to see how it handles conflicting edits. |
+| [TriageLens](https://github.com/Yurii201811/TriageLens) | [Retest a bug on two builds](https://yurii201811.github.io/demos/triagelens/) without giving the tester your expected answer. The [worked example](https://github.com/Yurii201811/TriageLens/blob/master/docs/retest.md#reproduce-the-inventory-example) follows a real counting bug in Recount Relay. |
 
 ## Open source
 
