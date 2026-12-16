@@ -2,15 +2,15 @@
 
 I build full-stack applications, data pipelines and local AI tools. I like problems where a small error can slip through an otherwise successful run, like a caption that changes a price or two stock counts that cancel each other out.
 
-**[Explore my portfolio](https://yurii201811.github.io/)** · [Check captions](https://yurii201811.github.io/demos/cuedecimal/) · [Compare stock counts](https://yurii201811.github.io/demos/recount-relay/) · [Browse merged contributions](https://yurii201811.github.io/open-source/)
+**[Explore my portfolio](https://yurii201811.github.io/)** · [Test a caption](https://yurii201811.github.io/projects/cuedecimal/#compare) · [Compare stock counts](https://yurii201811.github.io/demos/recount-relay/) · [Browse merged contributions](https://yurii201811.github.io/open-source/)
 
 ## Selected work
 
 | Project | What you can do |
 | --- | --- |
 | [CueDecimal](https://github.com/Yurii201811/cuedecimal) | Catch “50 pence” becoming “50 pounds” in captions with the same Rust engine on the command line and in WebAssembly. [Listen to both readings](https://yurii201811.github.io/#work) or [check the benchmark and its misses](https://yurii201811.github.io/projects/cuedecimal/#evaluation). |
-| [Recount Relay](https://github.com/Yurii201811/recount-relay) | Find stock changes that cancel across bins. Give a second person an [offline worksheet](https://github.com/Yurii201811/recount-relay/releases/latest/download/Recount-Relay.html) that hides the expected counts. |
-| [TaskSignal](https://github.com/Yurii201811/tasksignal) | [Trace a project idea](https://yurii201811.github.io/projects/tasksignal/#walkthrough) back to the original reports, then see how the next scan handles repeats. Built with Next.js, FastAPI and PostgreSQL. |
+| [Recount Relay](https://github.com/Yurii201811/recount-relay) | Find stock changes that cancel across bins. [Make a blind worksheet](https://yurii201811.github.io/projects/recount-relay/) so a second person can recount without seeing the expected quantities. |
+| [TaskSignal](https://github.com/Yurii201811/tasksignal) | [Trace an idea](https://yurii201811.github.io/projects/tasksignal/#walkthrough) to its original sources and share a [printable review](https://yurii201811.github.io/demos/tasksignal/). Built with Next.js, FastAPI and PostgreSQL. |
 | [MetroPulse](https://github.com/Yurii201811/metropulse-lakehouse) | Replay simulated transit data in DuckDB. [Compare two 45-day periods](https://yurii201811.github.io/demos/metropulse/) to see why revenue fell by $627 while revenue per trip rose. |
 | [BalanceDocket](https://github.com/Yurii201811/closeproof) | Check the dates and arithmetic behind a proposed adjustment. [See where the local model participates](https://yurii201811.github.io/projects/balancedocket/#evaluation) and what a person decides. |
 | [Paperless Review Companion](https://github.com/Yurii201811/paperless-review-companion) | Resume an interrupted batch and [compare two tagging runs](https://yurii201811.github.io/demos/paperless/). Both score 4/5. See which document now has an unnecessary action flag. |
